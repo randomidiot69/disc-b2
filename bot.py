@@ -169,15 +169,15 @@ def pick_tier():
 
     r = random.random()
 
-    # 3%
-    if r < 0.03:
+    # 2%
+    if r < 0.020:
         return "E"
 
     # 9.5%
-    elif r < 0.125:
+    elif r < 0.115:
         return "D"
 
-    # 87.5%
+    # 88.5%
     else:
         return "A"
 
